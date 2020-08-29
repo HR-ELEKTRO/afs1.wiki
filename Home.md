@@ -29,8 +29,6 @@ Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaa
 - [AFS30\_Bewaarovereenkomst\_vertrouwelijk\_rapport.pdf](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.pdf)
 
 
-
-
 ## Beoordelingsdocumenten
 
 Het beoordelingsadvies van de bedrijfsbegeleider: 
@@ -39,7 +37,21 @@ Het beoordelingsadvies van de bedrijfsbegeleider:
 - [AFS30\_BeoordelingsadviesBedrijf.pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.pdf)
 
 
+Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen: 
 
+- [AFS30\_Beoordelingshandleiding.docx](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.docx)
+- [AFS30\_Beoordelingshandleiding.pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.pdf)
+
+
+Formulier ter voorbereiding op de afstudeerzitting voor de examinatoren: 
+
+- [AFS30\_Voorbereidingsformulier.docx](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.docx)
+- [AFS30\_Voorbereidingsformulier.pdf](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.pdf)
+
+Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting en ondertekend door de afstudeercommissieleden: 
+
+- [AFS30\_Beoordelingsformulier.docx](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.docx)
+- [AFS30\_Beoordelingsformulier.pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
 
 
 
