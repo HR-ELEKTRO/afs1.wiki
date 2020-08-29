@@ -1,16 +1,36 @@
 # AFS30 - Afstuderen
 
-Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de module "AFS30 - Afstuderen" te verspreiden.
-
-De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/afs30/issues) aan.
+In deze wiki zijn documenten, die behoren bij de cursus Afstuderen ELEAFS30 van de opleiding Elektrotechniek aan Hogeschool Rotterdam, verzameld. 
 
 ## Cursushandleiding
 
-- [Cursushandleiding\_AFS30.pdf](Cursushandleiding/Cursushandleiding_AFS30.pdf) om dubbelzijdig af te drukken.
+De cursushandleiding bevat de belangrijkste informatie over het afstuderen
+
+- [Cursushandleiding\_AFS30.pdf](Cursushandleiding/Cursushandleiding.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding\_AFS30\_ebook.pdf](Cursushandleiding/Cursushandleiding_AFS30_ebook.pdf) om online te bekijken.
 
-## Projecthandboek Elektrotechniek
+## Administratieve documenten
+
+Tijdens het afstudeertraject zijn er een aantal documenten voor de administratieve afhandeling:  
 
 - [Projecthandboek.pdf](Projecthandboek/Projecthandboek.pdf) om dubbelzijdig af te drukken.
 - [Projecthandboek\_ebook.pdf](Projecthandboek/Projecthandboek_ebook.pdf) om online te bekijken.
 
+
+- [AFS30\_Bewaarovereenkomst\_vertrouwelijk\_rapport.pdf](AFS30_Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.pdf)
+
+
+
+
+## Beoordelingsdocumenten
+
+Tijdens de beoordeling van het afstuderen wordt gebruik gemaakt van de volgende documenten: 
+
+- [Projecthandboek.pdf](Projecthandboek/Projecthandboek.pdf) om dubbelzijdig af te drukken.
+- [Projecthandboek\_ebook.pdf](Projecthandboek/Projecthandboek_ebook.pdf) om online te bekijken.
+
+
+
+## Disclaimer
+
+De informatie op deze wiki is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/afs30/issues) aan.
