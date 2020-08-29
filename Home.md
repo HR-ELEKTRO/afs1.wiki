@@ -11,8 +11,6 @@ De cursushandleiding bevat de belangrijkste informatie over het afstuderen
 
 ## Administratieve documenten
 
-Tijdens het afstudeertraject zijn er een aantal documenten voor de administratieve afhandeling:  
-
 Het gegevensformulier bevat de belangrijkste gegevens van de student, het bedrijf en de bedrijfsbegeleider:
 
 - [AFS30\_Gegevensformuier.docx](Administratieve_Documenten/AFS30_Gegevensformulier.docx) 
@@ -25,8 +23,6 @@ Het driepartijenschoolcontract voor het afstuderen:
 - [AFS30\_Stageovereenkomst\_Engels.docx](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.docx)
 - [AFS30\_Stageovereenkomst\_Engels.pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.pdf)
 
-
-
 Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaar bij het bedrijf achterblijft na afronding van het afstudeertraject: 
 
 - [AFS30\_Bewaarovereenkomst\_vertrouwelijk\_rapport.docx](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.docx) 
@@ -37,10 +33,13 @@ Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaa
 
 ## Beoordelingsdocumenten
 
-Tijdens de beoordeling van het afstuderen wordt gebruik gemaakt van de volgende documenten: 
+Het beoordelingsadvies van de bedrijfsbegeleider: 
 
-- [Projecthandboek.pdf](Projecthandboek/Projecthandboek.pdf) om dubbelzijdig af te drukken.
-- [Projecthandboek\_ebook.pdf](Projecthandboek/Projecthandboek_ebook.pdf) om online te bekijken.
+- [AFS30\_BeoordelingsadviesBedrijf.docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.docx)
+- [AFS30\_BeoordelingsadviesBedrijf.pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.pdf)
+
+
+
 
 
 
