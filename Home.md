@@ -13,17 +13,17 @@ De cursushandleiding bevat de belangrijkste informatie over het afstuderen
 
 Tijdens het afstudeertraject zijn er een aantal documenten voor de administratieve afhandeling:  
 
-- Het gegevensformulier bevat de belangrijkste gegevens van de student, het bedrijf en de bedrijfsbegeleider:
+Het gegevensformulier bevat de belangrijkste gegevens van de student, het bedrijf en de bedrijfsbegeleider:
 
-[AFS30\_Gegevensformuier.docx](Administratieve_Documenten/AFS30_Gegevensformulier.docx) 
-[AFS30\_Gegevensformulier.pdf](Administratieve_Documenten/AFS30_Gegevensformulier.pdf)
+- [AFS30\_Gegevensformuier.docx](Administratieve_Documenten/AFS30_Gegevensformulier.docx) 
+- [AFS30\_Gegevensformulier.pdf](Administratieve_Documenten/AFS30_Gegevensformulier.pdf)
 
-- Het driepartijenschoolcontract voor het afstuderen: 
+Het driepartijenschoolcontract voor het afstuderen: 
 
-[AFS30\_Stageovereenkomst.docx](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.docx) Nederlandse versie 
-[AFS30\_Stageovereenkomst.pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.pdf)
-[AFS30\_Stageovereenkomst\_Engels.docx](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.docx)
-[AFS30\_Stageovereenkomst\_Engels.pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.pdf)
+- [AFS30\_Stageovereenkomst.docx](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.docx) Nederlandse versie 
+- [AFS30\_Stageovereenkomst.pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.pdf)
+- [AFS30\_Stageovereenkomst\_Engels.docx](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.docx)
+- [AFS30\_Stageovereenkomst\_Engels.pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.pdf)
 
 
 
