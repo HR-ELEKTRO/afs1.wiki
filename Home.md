@@ -17,6 +17,10 @@ Tijdens het afstudeertraject zijn er een aantal documenten voor de administratie
 - [Projecthandboek\_ebook.pdf](Projecthandboek/Projecthandboek_ebook.pdf) om online te bekijken.
 
 
+
+
+
+- [AFS30\_Bewaarovereenkomst\_vertrouwelijk\_rapport.docx](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.docx) als het afstudeerverslag strikt vertrouwelijk moet worden behandeld. 
 - [AFS30\_Bewaarovereenkomst\_vertrouwelijk\_rapport.pdf](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.pdf)
 
 
