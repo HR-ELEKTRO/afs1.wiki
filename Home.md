@@ -1,15 +1,32 @@
-# AFS30 - Afstuderen
+# ELEAFS30 - Afstuderen
 
-In deze wiki zijn documenten, die behoren bij de cursus Afstuderen ELEAFS30 van de opleiding Elektrotechniek aan Hogeschool Rotterdam, verzameld. 
+In deze wiki is de belangrijkste informatie over het Afstuderen ELEAFS30 van de opleiding Elektrotechniek aan Hogeschool Rotterdam te vinden. 
 
-## Cursushandleiding
+## Algemene informatie
 
 De cursushandleiding bevat de belangrijkste informatie over het afstuderen
 
-- [Cursushandleiding\_AFS30.pdf](Cursushandleiding/Cursushandleiding.pdf) om dubbelzijdig af te drukken.
-- [Cursushandleiding\_AFS30\_ebook.pdf](Cursushandleiding/Cursushandleiding_AFS30_ebook.pdf) om online te bekijken.
+- [Cursushandleiding\_AFS30.pdf](Cursushandleiding/Cursushandleiding.pdf) 
+(* - [Cursushandleiding\_AFS30\_ebook.pdf](Cursushandleiding/Cursushandleiding_AFS30_ebook.pdf) om online te bekijken. *)
 
-## Administratieve documenten
+
+## Terugkomdagen 
+
+Beknopte informatie over de terugkomdagen en het afstuderen in het algemeen: 
+
+- [Terugkomdagen\_Presentatie.pdf](Terugkomdagen/Terugkomdagen_Presentatie.pdf)
+
+Planning van de terugkomdagen zijn hier gegeven: 
+
+- [Terugkomdagen\_Planning.pdf](Terugkomdagen/Terugkomdagen_Planning.pdf)
+
+
+## Documenten
+
+De meest gebruikte documenten van deze cursus zijn hieronder verzameld. 
+
+
+### Administratieve documenten
 
 Het gegevensformulier bevat de belangrijkste gegevens van de student, het bedrijf en de bedrijfsbegeleider:
 
@@ -29,7 +46,7 @@ Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaa
 - [AFS30\_Bewaarovereenkomst\_vertrouwelijk\_rapport.pdf](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.pdf)
 
 
-## Beoordelingsdocumenten
+### Beoordelingsdocumenten
 
 Het beoordelingsadvies van de bedrijfsbegeleider: 
 
