@@ -14,9 +14,11 @@ Beknopte informatie over de terugkomdagen en het afstuderen in het algemeen:
 
 - [Terugkomdagen\_Presentatie.pdf](Terugkomdagen/Terugkomdagen_Presentatie.pdf)
 
-Planning van de terugkomdagen zijn hier gegeven: 
+Planning van de terugkomdagen zijn te vinden op Teams onder Bestanden Terugkomdagen.  
 
-- [Terugkomdagen\_Planning.pdf](Terugkomdagen/Terugkomdagen_Planning.pdf)
+## Afstudeerzittingen
+
+De geplande afstudeerzittingen zijn te vinden Teams onder Bestanden Afstudeerzittingen. 
 
 
 ## Documenten
