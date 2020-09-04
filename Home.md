@@ -32,38 +32,33 @@ Het gegevensformulier bevat de belangrijkste gegevens van de student, het bedrij
 
 Het driepartijenschoolcontract voor het afstuderen: 
 
-- [AFS30\_Stageovereenkomst.docx](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.docx) Nederlandse versie 
-- [AFS30\_Stageovereenkomst.pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.pdf)
-- [AFS30\_Stageovereenkomst\_Engels.docx](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.docx)
-- [AFS30\_Stageovereenkomst\_Engels.pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.pdf)
+- AFS30\_Stageovereenkomst (Nederlands) [docx](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.docx)  [pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.pdf)
+- AFS30\_Stageovereenkomst (Engels) [docx](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.docx) [pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.pdf)
 
 Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaar bij het bedrijf achterblijft na afronding van het afstudeertraject: 
 
-- [AFS30\_Bewaarovereenkomst\_vertrouwelijk\_rapport.docx](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.docx) 
-- [AFS30\_Bewaarovereenkomst\_vertrouwelijk\_rapport.pdf](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.pdf)
+- AFS30\_Bewaarovereenkomst vertrouwelijk rapport [docx](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.docx)  [pdf](Administratieve_Documenten/AFS30_Bewaarovereenkomst_vertrouwelijk_rapport.pdf)
 
 
 ### Beoordelingsdocumenten
 
 Het beoordelingsadvies van de bedrijfsbegeleider: 
 
-- [AFS30\_BeoordelingsadviesBedrijf.docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.docx)
-- [AFS30\_BeoordelingsadviesBedrijf.pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.pdf)
+- AFS30\_BeoordelingsadviesBedrijf [docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.docx) [pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.pdf)
 
 Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen: 
 
-- [AFS30\_Beoordelingshandleiding.docx](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.docx)
-- [AFS30\_Beoordelingshandleiding.pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.pdf)
+- AFS30\_Beoordelingshandleiding [docx](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.docx) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.pdf)
 
 Formulier ter voorbereiding op de afstudeerzitting voor de examinatoren: 
 
-- [AFS30\_Voorbereidingsformulier.docx](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.docx)
-- [AFS30\_Voorbereidingsformulier.pdf](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.pdf)
+- AFS30\_Voorbereidingsformulier [docx](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.docx)
+- [pdf](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.pdf)
 
 Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting en ondertekend door de afstudeercommissieleden: 
 
-- [AFS30\_Beoordelingsformulier.docx](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.docx)
-- [AFS30\_Beoordelingsformulier.pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
+- AFS30\_Beoordelingsformulier [docx](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.docx)
+- [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
 
 
 ## Disclaimer
