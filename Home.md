@@ -52,13 +52,11 @@ Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen:
 
 Formulier ter voorbereiding op de afstudeerzitting voor de examinatoren: 
 
-- AFS30\_Voorbereidingsformulier [docx](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.docx)
-- [pdf](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.pdf)
+- AFS30\_Voorbereidingsformulier [docx](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.docx) [pdf](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.pdf)
 
 Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting en ondertekend door de afstudeercommissieleden: 
 
-- AFS30\_Beoordelingsformulier [docx](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.docx)
-- [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
+- AFS30\_Beoordelingsformulier [docx](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.docx) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
 
 
 ## Disclaimer
