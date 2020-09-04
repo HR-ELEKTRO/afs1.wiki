@@ -28,8 +28,7 @@ De meest gebruikte documenten van deze cursus zijn hieronder verzameld.
 
 Het gegevensformulier bevat de belangrijkste gegevens van de student, het bedrijf en de bedrijfsbegeleider:
 
-- [AFS30\_Gegevensformulier.docx](Administratieve_Documenten/AFS30_Gegevensformulier.docx) 
-- [AFS30\_Gegevensformulier.pdf](Administratieve_Documenten/AFS30_Gegevensformulier.pdf)
+- AFS30\_Gegevensformulier [docx](Administratieve_Documenten/AFS30_Gegevensformulier.docx) [pdf](Administratieve_Documenten/AFS30_Gegevensformulier.pdf)
 
 Het driepartijenschoolcontract voor het afstuderen: 
 
