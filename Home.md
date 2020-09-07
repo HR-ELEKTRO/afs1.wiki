@@ -20,7 +20,7 @@ Planning van de terugkomdagen zijn te vinden op Teams onder Bestanden Terugkomda
 
 De geplande afstudeerzittingen zijn te vinden Teams onder Bestanden Afstudeerzittingen. 
 
-Voor online afstudeerzittingen geldt het [EAS protocol](Administratieve_Documenten/EAS-ELE-Protocol voor het online afnemen van het afstudeerassessment_v1.0_BS_DB.pdf)
+Voor online afstudeerzittingen geldt het [EAS protocol](Administratieve_Documenten/EAS-ELE-Protocol voor het online afnemen van het afstudeerassessment_v1.0_BS_DB.pdf).
 
  
 
