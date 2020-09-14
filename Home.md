@@ -8,6 +8,10 @@ De cursushandleiding bevat de belangrijkste informatie over het afstuderen
 
 - [Cursushandleiding\_AFS30.pdf](Cursushandleiding/Cursushandleiding.pdf) 
 
+Een voorlichtingspresentatie geeft in het kort een overzicht van het afstuderen
+
+- [Afstuderen\_Voorlichting.pdf](Voorlichting/Afstuderen_Voorlichting.pdf) 
+
 ## Terugkomdagen 
 
 Beknopte informatie over de terugkomdagen en het afstuderen in het algemeen: 
