@@ -57,7 +57,7 @@ Het beoordelingsadvies van de bedrijfsbegeleider:
 
 Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen: 
 
-- AFS30\_Beoordelingshandleiding [docx](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.docx) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.pdf)
+- AFS30\_Beoordelingshandleiding [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.pdf)
 
 Formulier ter voorbereiding op de afstudeerzitting voor de examinatoren: 
 
