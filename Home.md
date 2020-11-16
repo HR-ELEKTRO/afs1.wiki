@@ -54,6 +54,7 @@ Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaa
 Het beoordelingsadvies van de bedrijfsbegeleider: 
 
 - AFS30\_BeoordelingsadviesBedrijf [docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.docx) [pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.pdf)
+- AFS30\_BeoordelingsadviesBedrijf (EN) [docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf_EN.docx) [pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf_EN.pdf)
 
 Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen: 
 
