@@ -6,7 +6,7 @@ In deze wiki is de belangrijkste informatie over het Afstuderen ELEAFS30 van de 
 
 De cursushandleiding bevat de belangrijkste informatie over het afstuderen
 
-- [Cursushandleiding\_AFS30.pdf](Cursushandleiding/Cursushandleiding.pdf) 
+- [AFS30\_Cursushandleiding.pdf](Cursushandleiding/AFS30_Cursushandleiding.pdf) 
 
 Een voorlichtingspresentatie geeft in het kort een overzicht van het afstuderen
 
