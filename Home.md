@@ -68,6 +68,9 @@ Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting e
 
 - AFS30\_Beoordelingsformulier [docx](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.docx) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
 
+### Verslag
+
+- [Bladwijzers toevoegen aan jouw PDF](https://bitbucket.org/HR_ELEKTRO/afs30/wiki/Bookmarks)
 
 ## Disclaimer
 
