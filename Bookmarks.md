@@ -5,7 +5,7 @@ Wanneer je gebruik maakt van Word kun je bij het exporteren van je verslag naar 
 ![Bladwijzers_in_adobe](bookmarks_adobe.png)
 
 ## Toevoegen in Word
-Via File->Save a Copy selecteer *.pdf en klik op *More options..*
+Via *File->Save a Copy* selecteer \*.pdf en klik op *More options..*
 
 ![Bladwijzers_in_word](bookmarks_word.png)
 
