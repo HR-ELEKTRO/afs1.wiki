@@ -62,7 +62,7 @@ Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen:
 - AFS30\_Beoordelingshandleiding (2022-23) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding_2022_23.pdf)
 
 
-Competentieverantwoording: 
+Competentieverantwoording (ter informatie): 
 
 - AFS30\_Competentieverantwoording [pdf](Beoordelingsdocumenten/AFS30_CompetentieVerantwoording.pdf)
 
