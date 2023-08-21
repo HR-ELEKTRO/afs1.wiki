@@ -64,7 +64,7 @@ Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen:
 
 Competentieverantwoording (ter informatie): 
 
-- AFS30\_Competentieverantwoording [pdf](Beoordelingsdocumenten/AFS30_CompetentieVerantwoording.pdf)
+- AFS30\_CompetentieVerantwoording [pdf](Beoordelingsdocumenten/AFS30_CompetentieVerantwoording.pdf)
 
 
 Formulier ter voorbereiding op de afstudeerzitting voor de examinatoren: 
