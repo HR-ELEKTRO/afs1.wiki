@@ -37,7 +37,7 @@ De meest gebruikte documenten van deze cursus zijn hieronder verzameld.
 
 Het gegevensformulier bevat de belangrijkste gegevens van de student, het bedrijf en de bedrijfsbegeleider:
 
-- AFS30\_Gegevensformulier [docx](Administratieve_Documenten/AFS30_Gegevensformulier.docx) [pdf](Administratieve_Documenten/AFS30_Gegevensformulier.pdf)
+- AFS30\_Gegevensformulier [pdf](Administratieve_Documenten/AFS30_Gegevensformulier.pdf)
 
 Het driepartijenschoolcontract voor het afstuderen: 
 
@@ -54,19 +54,30 @@ Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaa
 Het beoordelingsadvies van de bedrijfsbegeleider: 
 
 - AFS30\_BeoordelingsadviesBedrijf [docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.docx) [pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.pdf)
-- AFS30\_BeoordelingsadviesBedrijf (EN) [docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf_EN.docx) [pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf_EN.pdf)
 
 Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen: 
 
 - AFS30\_Beoordelingshandleiding [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.pdf)
 
+- AFS30\_Beoordelingshandleiding (2022-23) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding_2022_23.pdf)
+
+
+Competentieverantwoording: 
+
+- AFS30\_Competentieverantwoording [pdf](Beoordelingsdocumenten/AFS30_CompetentieVerantwoording.pdf)
+
+
 Formulier ter voorbereiding op de afstudeerzitting voor de examinatoren: 
 
-- AFS30\_Voorbereidingsformulier [docx](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.docx) [pdf](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.pdf)
+- AFS30\_Voorbereidingsformulier [pdf](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.pdf)
 
 Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting en ondertekend door de afstudeercommissieleden: 
 
-- AFS30\_Beoordelingsformulier [docx](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.docx) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
+- AFS30\_Beoordelingsformulier [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
+
+(Gebruik Adobe Acrobat om dit formulier in te vullen)
+
+- AFS30\_Beoordelingsformulier (2022-23) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier_2022_23.pdf)
 
 ### Verslag
 
