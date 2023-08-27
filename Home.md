@@ -71,6 +71,8 @@ Formulier ter voorbereiding op de afstudeerzitting voor de examinatoren:
 
 - AFS30\_Voorbereidingsformulier [pdf](Beoordelingsdocumenten/AFS30_Voorbereidingsformulier.pdf)
 
+(Gebruik Adobe Acrobat om dit formulier in te vullen)
+
 Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting en ondertekend door de afstudeercommissieleden: 
 
 - AFS30\_Beoordelingsformulier [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier.pdf)
