@@ -83,7 +83,7 @@ Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting e
 
 ### Verslag
 
-- [Bladwijzers toevoegen aan jouw PDF](https://bitbucket.org/HR_ELEKTRO/afs30/wiki/Bookmarks)
+- [Bladwijzers toevoegen aan jouw PDF](Bookmarks)
 
 ## Disclaimer
 
