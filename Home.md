@@ -59,8 +59,6 @@ Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen:
 
 - AFS30\_Beoordelingshandleiding [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.pdf)
 
-- AFS30\_Beoordelingshandleiding (2022-23) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding_2022_23.pdf)
-
 
 Competentieverantwoording (ter informatie): 
 
@@ -79,7 +77,6 @@ Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting e
 
 (Gebruik Adobe Acrobat om dit formulier in te vullen)
 
-- AFS30\_Beoordelingsformulier (2022-23) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingsformulier_2022_23.pdf)
 
 ### Verslag
 
