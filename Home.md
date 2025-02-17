@@ -41,8 +41,8 @@ Het gegevensformulier bevat de belangrijkste gegevens van de student, het bedrij
 
 Het driepartijenschoolcontract voor het afstuderen: 
 
-- AFS30\_Stageovereenkomst (Nederlands) [docx](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.docx)  [pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_2019_09.pdf)
-- AFS30\_Stageovereenkomst (Engels) [docx](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.docx) [pdf](Administratieve_Documenten/AFS30_Stageovereenkomst_Engels_2018_11.pdf)
+- AFS30\_Stageovereenkomst (Nederlands) [docx](Administratieve_Documenten/model-stageovereenkomst_2022.docx)  [pdf](Administratieve_Documenten/model-stageovereenkomst_2022.pdf)
+- AFS30\_Stageovereenkomst (Engels) [docx](Administratieve_Documenten/model-internship-agreement_2022.docx) [pdf](Administratieve_Documenten/model-internship-agreement_2022.pdf)
 
 Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaar bij het bedrijf achterblijft na afronding van het afstudeertraject: 
 
