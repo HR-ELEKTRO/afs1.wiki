@@ -8,6 +8,10 @@ De cursushandleiding bevat de belangrijkste informatie over het afstuderen
 
 - [AFS30\_Cursushandleiding.pdf](Cursushandleiding/AFS30_Cursushandleiding.pdf) 
 
+Cursushandleiding geldend voor studenten die in studiejaar 2024-25 gestart zijn met afstuderen
+
+- [AFS30\_Cursushandleiding_2024_25.pdf](Cursushandleiding/AFS30_Cursushandleiding_2024_25.pdf) 
+
 Een voorlichtingspresentatie geeft in het kort een overzicht van het afstuderen
 
 - [Afstuderen\_Voorlichting.pdf](Voorlichting/Afstuderen_Voorlichting.pdf) 
@@ -53,11 +57,11 @@ Als het afstudeerverslag strikt vertrouwelijk moet worden en alleen een exemplaa
 
 Het beoordelingsadvies van de bedrijfsbegeleider: 
 
-- AFS30\_BeoordelingsadviesBedrijf [docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.docx) [pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf.pdf)
+- AFS30\_BeoordelingsadviesBedrijf [docx](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf_2023.docx) [pdf](Beoordelingsdocumenten/AFS30_BeoordelingsadviesBedrijf_2023.pdf)
 
 Handleiding voor de afstudeercommissieleden ter beoordeling van het afstuderen: 
 
-- AFS30\_Beoordelingshandleiding [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding.pdf)
+- AFS30\_Beoordelingshandleiding (Versie 2.0) [pdf](Beoordelingsdocumenten/AFS30_Beoordelingshandleiding_2_0.pdf)
 
 
 Competentieverantwoording (ter informatie): 
