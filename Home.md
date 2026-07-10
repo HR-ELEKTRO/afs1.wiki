@@ -84,4 +84,4 @@ Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting e
 
 ## Disclaimer
 
-De informatie op deze wiki is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/afs30/issues) aan.
+De informatie op deze wiki is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/afs1/issues) aan.
