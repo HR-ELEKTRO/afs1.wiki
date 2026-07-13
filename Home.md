@@ -1,6 +1,6 @@
-# ELEAFS30 - Afstuderen
+# AFS1 - Afstuderen
 
-In deze wiki is de belangrijkste informatie over het Afstuderen ELEAFS30 van de opleiding Elektrotechniek aan Hogeschool Rotterdam te vinden. 
+In deze wiki is de belangrijkste informatie over het Afstuderen AFS1 van de opleiding Elektrotechniek aan Hogeschool Rotterdam te vinden. 
 
 ## Algemene informatie
 
