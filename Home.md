@@ -66,7 +66,7 @@ Formulier ter voorbereiding op de afstudeerzitting voor de examinatoren:
 
 Beoordelingsformulier dat dient te worden ingevuld tijdens de afstudeerzitting en ondertekend door de afstudeercommissieleden: 
 
-- AFS1\_Beoordelingsformulier [pdf](Beoordelingsdocumenten/AFS1_Beoordelingsformulier_2_0.pdf)
+- AFS1\_Beoordelingsformulier [pdf](Beoordelingsdocumenten/AFS1_Beoordelingsformulier_2_0a.pdf)
 
 (Gebruik Adobe Acrobat om dit formulier in te vullen)
 
